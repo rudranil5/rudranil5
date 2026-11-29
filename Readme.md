@@ -109,9 +109,9 @@
    ### 🔭And ...
   <p align="center">
   <img src="https://imgs.search.brave.com/4Zluu1ckEki0S-NlIADykBpvcYSn8yStq9m2jvKV6Yk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8zLzM1L1R1/eC5zdmcvMjUwcHgt/VHV4LnN2Zy5wbmc" alt ="Linux" style="height:75px;">  
-  ~                         ~
+  ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
   <img src="https://www.simplilearn.com/ice9/free_resources_article_thumb/Solidity_Programming_2.jfif" alt = "Solidity" style="height:55px;">
-~ ~
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 <img src= "https://git-scm.com/images/logos/downloads/Git-Logo-2Color.svg" alt="git" style="height:75px">
    
   </p>
