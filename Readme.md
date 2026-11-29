@@ -92,7 +92,7 @@
   <img src= "https://imgs.search.brave.com/Hi6DZ0uK_c4CyBuG7qmjO7sxK_Y64Yreuw2FOM-nopc/rs:fit:200:200:1:0/g:ce/aHR0cHM6Ly9hdmF0/YXJzLmdpdGh1YnVz/ZXJjb250ZW50LmNv/bS91LzMxNzQ2MjM0/P3M9MjAwJmFtcDt2/PTQ" alt="HackTheBox" style="height:65px">
   
   <br>
-    
+  
   <!--img src="" alt="HackerRank" style="height:40px; background-color: white;" -->
  
   
@@ -105,7 +105,7 @@
   </p>
   
   ---
-
+<br> <br>
    ### 🔭And ...
   <p align="center">
   <img src="https://imgs.search.brave.com/4Zluu1ckEki0S-NlIADykBpvcYSn8yStq9m2jvKV6Yk/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi8zLzM1L1R1/eC5zdmcvMjUwcHgt/VHV4LnN2Zy5wbmc" alt ="Linux" style="height:75px;">  
@@ -115,7 +115,9 @@
 <img src= "https://git-scm.com/images/logos/downloads/Git-Logo-2Color.svg" alt="git" style="height:75px">
    
   </p>
+  <br> 
   <hr>
+  <br> 
 
   ### 📈 GitHub Statistics
 
